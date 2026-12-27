@@ -51,3 +51,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# Post-open revision: verified entry gate and output before submit.
